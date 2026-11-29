@@ -26,7 +26,13 @@ Every dataset page links straight to its files: CSV, Parquet and single-file SQL
 - [IPL and International Cricket Ball-by-Ball Dataset, Updated Daily (Hugging Face)](https://huggingface.co/datasets/amarharolikar/ipl-international-cricket-ball-by-ball)
 - [India Mutual Fund NAV History (AMFI), Daily (Kaggle)](https://www.kaggle.com/datasets/amarharolikar/india-mutual-fund-nav-history)
 - [India Mutual Fund NAV History (AMFI), Updated Daily (Hugging Face)](https://huggingface.co/datasets/amarharolikar/india-mutual-fund-nav-history)
+- [Trump Stock Trades and Financial Disclosures (Kaggle)](https://www.kaggle.com/datasets/amarharolikar/trump-stock-trades-financial-disclosures)
+- [Trump Stock Trades and Financial Disclosures (Hugging Face)](https://huggingface.co/datasets/amarharolikar/trump-stock-trades-financial-disclosures)
 
 ## Terms
 
 Each group page names its source and links to its terms. Every dataset is provided as is, with no guarantee of accuracy, completeness or availability.
+
+## About
+
+Published by Amar Harolikar at TigZig, a toolkit built by an analyst, for analysts: free data tools, APIs and datasets. More at [tigzig.com](https://www.tigzig.com). [LinkedIn](https://www.linkedin.com/in/amarharolikar)
