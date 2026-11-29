@@ -1,5 +1,7 @@
 # MFPRO
 
+![MFPRO, refreshed daily](cover.png)
+
 Indian mutual funds from AMFI: daily NAV for every scheme since 2006, scheme details and data-quality notes.
 
 Browse on tigzig.com: https://www.tigzig.com/downloads#app-mf · JSON for this group: https://api.tigzig.com/downloads/mf

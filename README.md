@@ -22,8 +22,10 @@ Every dataset page links straight to its files: CSV, Parquet and single-file SQL
 
 ## Also on Kaggle and Hugging Face
 
-- [IPL & International Cricket Ball-by-Ball, Daily (Kaggle)](https://www.kaggle.com/datasets/amarharolikar/ipl-international-cricket-ball-by-ball)
-- [IPL and International Cricket Ball-by-Ball Data, Updated Daily (Hugging Face)](https://huggingface.co/datasets/amarharolikar/ipl-international-cricket-ball-by-ball)
+- [IPL & International Cricket Dataset, Daily (Kaggle)](https://www.kaggle.com/datasets/amarharolikar/ipl-international-cricket-ball-by-ball)
+- [IPL and International Cricket Ball-by-Ball Dataset, Updated Daily (Hugging Face)](https://huggingface.co/datasets/amarharolikar/ipl-international-cricket-ball-by-ball)
+- [India Mutual Fund NAV History (AMFI), Daily (Kaggle)](https://www.kaggle.com/datasets/amarharolikar/india-mutual-fund-nav-history)
+- [India Mutual Fund NAV History (AMFI), Updated Daily (Hugging Face)](https://huggingface.co/datasets/amarharolikar/india-mutual-fund-nav-history)
 
 ## Terms
 
