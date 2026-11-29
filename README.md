@@ -28,6 +28,8 @@ Every dataset page links straight to its files: CSV, Parquet and single-file SQL
 - [India Mutual Fund NAV History (AMFI), Updated Daily (Hugging Face)](https://huggingface.co/datasets/amarharolikar/india-mutual-fund-nav-history)
 - [Trump Stock Trades and Financial Disclosures (Kaggle)](https://www.kaggle.com/datasets/amarharolikar/trump-stock-trades-financial-disclosures)
 - [Trump Stock Trades and Financial Disclosures (Hugging Face)](https://huggingface.co/datasets/amarharolikar/trump-stock-trades-financial-disclosures)
+- [India BRSR Workforce, Pay and Complaints Data (Kaggle)](https://www.kaggle.com/datasets/amarharolikar/india-brsr-esg-data)
+- [India BRSR Workforce, Pay and Complaints Data (Hugging Face)](https://huggingface.co/datasets/amarharolikar/india-brsr-esg-data)
 
 ## Terms
 
