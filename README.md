@@ -34,6 +34,8 @@ Every dataset page links straight to its files: CSV, Parquet and single-file SQL
 - [India Corporate Filings and Red Flags (NSE), Updated Daily (Hugging Face)](https://huggingface.co/datasets/amarharolikar/india-corporate-filings-red-flags)
 - [India FPI, FII, DII and Mutual Fund Flows (Kaggle)](https://www.kaggle.com/datasets/amarharolikar/india-fpi-fii-dii-mutual-fund-flows)
 - [India FPI, FII, DII and Mutual Fund Flows (Hugging Face)](https://huggingface.co/datasets/amarharolikar/india-fpi-fii-dii-mutual-fund-flows)
+- [India Bank Credit by Sector (RBI), Monthly (Kaggle)](https://www.kaggle.com/datasets/amarharolikar/india-bank-credit-by-sector-rbi)
+- [India Bank Credit by Sector (RBI), Monthly (Hugging Face)](https://huggingface.co/datasets/amarharolikar/india-bank-credit-by-sector-rbi)
 
 ## Terms
 
