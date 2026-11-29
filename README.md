@@ -30,6 +30,8 @@ Every dataset page links straight to its files: CSV, Parquet and single-file SQL
 - [Trump Stock Trades and Financial Disclosures (Hugging Face)](https://huggingface.co/datasets/amarharolikar/trump-stock-trades-financial-disclosures)
 - [India BRSR Workforce, Pay and Complaints Data (Kaggle)](https://www.kaggle.com/datasets/amarharolikar/india-brsr-esg-data)
 - [India BRSR Workforce, Pay and Complaints Data (Hugging Face)](https://huggingface.co/datasets/amarharolikar/india-brsr-esg-data)
+- [India Corporate Filings and Red Flags, Daily (Kaggle)](https://www.kaggle.com/datasets/amarharolikar/india-corporate-filings-red-flags)
+- [India Corporate Filings and Red Flags (NSE), Updated Daily (Hugging Face)](https://huggingface.co/datasets/amarharolikar/india-corporate-filings-red-flags)
 
 ## Terms
 
