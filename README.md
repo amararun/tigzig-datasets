@@ -32,6 +32,8 @@ Every dataset page links straight to its files: CSV, Parquet and single-file SQL
 - [India BRSR Workforce, Pay and Complaints Data (Hugging Face)](https://huggingface.co/datasets/amarharolikar/india-brsr-esg-data)
 - [India Corporate Filings and Red Flags, Daily (Kaggle)](https://www.kaggle.com/datasets/amarharolikar/india-corporate-filings-red-flags)
 - [India Corporate Filings and Red Flags (NSE), Updated Daily (Hugging Face)](https://huggingface.co/datasets/amarharolikar/india-corporate-filings-red-flags)
+- [India FPI, FII, DII and Mutual Fund Flows (Kaggle)](https://www.kaggle.com/datasets/amarharolikar/india-fpi-fii-dii-mutual-fund-flows)
+- [India FPI, FII, DII and Mutual Fund Flows (Hugging Face)](https://huggingface.co/datasets/amarharolikar/india-fpi-fii-dii-mutual-fund-flows)
 
 ## Terms
 
