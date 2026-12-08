@@ -1,6 +1,6 @@
 # TigZig datasets
 
-**Most datasets refresh daily or several times a day.** Each group page shows every dataset's schedule. Last checked 7 Dec 2026.
+**Most datasets refresh daily or several times a day.** Each group page shows every dataset's schedule. Last checked 8 Dec 2026.
 
 Free data downloads from TigZig: Indian mutual funds and SIF, global macro and markets, Indian listed-company signals, and ball-by-ball cricket. No sign-up is needed. The files are hosted on tigzig.com and this repository is the index.
 
@@ -36,6 +36,8 @@ Every dataset page links straight to its files: CSV, Parquet and single-file SQL
 - [India FPI, FII, DII and Mutual Fund Flows (Hugging Face)](https://huggingface.co/datasets/amarharolikar/india-fpi-fii-dii-mutual-fund-flows)
 - [India Bank Credit by Sector (RBI), Monthly (Kaggle)](https://www.kaggle.com/datasets/amarharolikar/india-bank-credit-by-sector-rbi)
 - [India Bank Credit by Sector (RBI), Monthly (Hugging Face)](https://huggingface.co/datasets/amarharolikar/india-bank-credit-by-sector-rbi)
+- [US Bank, Credit Union and Household Debt Data (Kaggle)](https://www.kaggle.com/datasets/amarharolikar/us-bank-credit-union-household-debt)
+- [US Bank, Credit Union and Household Debt Data (FDIC, NCUA, New York Fed) (Hugging Face)](https://huggingface.co/datasets/amarharolikar/us-bank-credit-union-household-debt)
 
 ## Terms
 
