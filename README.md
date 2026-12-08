@@ -38,6 +38,8 @@ Every dataset page links straight to its files: CSV, Parquet and single-file SQL
 - [India Bank Credit by Sector (RBI), Monthly (Hugging Face)](https://huggingface.co/datasets/amarharolikar/india-bank-credit-by-sector-rbi)
 - [US Bank, Credit Union and Household Debt Data (Kaggle)](https://www.kaggle.com/datasets/amarharolikar/us-bank-credit-union-household-debt)
 - [US Bank, Credit Union and Household Debt Data (FDIC, NCUA, New York Fed) (Hugging Face)](https://huggingface.co/datasets/amarharolikar/us-bank-credit-union-household-debt)
+- [Business and Financial News Headlines, Daily (Kaggle)](https://www.kaggle.com/datasets/amarharolikar/financial-news-headlines-daily)
+- [Business and Financial News Headlines, Updated Daily (Hugging Face)](https://huggingface.co/datasets/amarharolikar/financial-news-headlines-daily)
 
 ## Terms
 
