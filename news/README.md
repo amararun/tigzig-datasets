@@ -8,7 +8,7 @@ Browse on tigzig.com: https://www.tigzig.com/downloads#app-news · JSON for this
 
 | Dataset | What it holds | Updated | Files |
 |---|---|---|---|
-| **News headlines (70+ feeds)**<br>[Docs](https://www.tigzig.com/apis/news) | One row per headline since 25 Oct 2026: publisher time, source, feed, category, title, link to the publisher, the feed's own summary line, a 0 to 1 relevance score, and a duplicate marker. The whole history is in one file, rebuilt daily. | daily | [Parquet](https://api.tigzig.com/news/v1/download/news_headlines.parquet) · [CSV.gz](https://api.tigzig.com/news/v1/download/news_headlines.csv.gz) |
+| **News headlines (70+ feeds)**<br>[Docs](https://www.tigzig.com/apis/news) | One row per headline since 25 Oct 2026: publisher time, source, feed, category, title, link to the publisher, the feed's own summary line, a relevance score from 0 to 100, and a duplicate marker. The whole history is in one file, rebuilt daily. | daily | [Parquet](https://api.tigzig.com/news/v1/download/news_headlines.parquet) · [CSV.gz](https://api.tigzig.com/news/v1/download/news_headlines.csv.gz) |
 
 Provided as is, with no guarantee of accuracy, completeness or availability.
 
